@@ -1,12 +1,22 @@
+# Dependancies
+* Java 17
+* docker
+
 # build backend
 Go into the backend/app folder and run this command:
 ### linux/mac
-`./gradlew build`
+```bash
+./gradlew build
+```
 ### windows
-`gradlew build`
+```powershell
+gradlew build
+```
 
 #  run  docker
 go into the root directory of this repository and run 
-`docker-compose up -d` 
+```
+docker-compose up -d
+``` 
 
-if this fails you might need admin privileges
+If this fails you might need admin privileges.
