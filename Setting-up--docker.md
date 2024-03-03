@@ -8,8 +8,8 @@ docker-compose up -d --build
 ``` 
 # issues
 If this fails you might need admin privileges.
-Make sure that the file backend/db/password.txt exists, you have to make this yourself
-If you have issues connecting to the database try the following
+Make sure that the file backend/db/password.txt exists, you have to make this yourself\\
+If you have issues connecting to the database try the following:\\
 Make sure there is only 1 server running on port 5432 
 This can be check by running (on linux)
 ```
