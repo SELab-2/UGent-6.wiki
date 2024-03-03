@@ -3,7 +3,6 @@
 * docker
 #  run  docker
 go into the **root directory** of this repository and run 
-## linux
 ```
 docker-compose up -d --build
 ``` 
