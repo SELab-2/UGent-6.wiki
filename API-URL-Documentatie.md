@@ -31,7 +31,7 @@ Alle vakken waar je aan kan oplijsten.
 
 Vraag info over 1 bepaald vak.
 
-- **URL:** `/courses/{vak_naam}
+- **URL:** `/courses/{vak_naam}`
 - **Method:** `GET`
 - **parameters:**
   - `vak_naam` (required) - De naam van het vak waar je info van wil vragen
