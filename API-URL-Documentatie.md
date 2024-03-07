@@ -3,7 +3,7 @@ Beschrijving van de endpoints.
 
 ## Basis Url ##
 
-De url waar elke endpoint op is gebouwd is (https://sel2-6.ugent.be/api)
+De url waar elke endpoint op is gebouwd is (https://sel2-6.ugent.be/api/)
 
 ## Authenticatie ##
 
