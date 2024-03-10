@@ -5,12 +5,12 @@
 go into the **root directory** of this repository and run 
 ```
 docker-compose up -d --build
-```sh
+```
 
 If you want to run a specific service
 ```
 docker-compose up -d <service_name> --build
-```sh
+```
 
 # issues
 If this fails you might need admin privileges.
@@ -28,4 +28,4 @@ Also try deleting the volume and rerunning the compose command, this will create
 do this with 
 ```
 docker volume rm <project_directory_name>_postgres-data
-```sh
+```
