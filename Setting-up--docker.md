@@ -23,7 +23,7 @@ Make sure there is only 1 server running on port 5432
 This can be check by running (on linux)
 ```
 sudo lsof -i :5432
-```sh
+```
 Also try deleting the volume and rerunning the compose command, this will create a fresh volume
 do this with 
 ```
