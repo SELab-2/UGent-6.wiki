@@ -1,6 +1,8 @@
 # API Documentatie
 Beschrijving van de endpoints.
 
+Een online oplijsting is [hier](https://bp374g7bf9.apidog.io/) te vinden.
+
 ## Basis Url ##
 
 De url waar elke endpoint op is gebouwd is (https://sel2-6.ugent.be/api/)
