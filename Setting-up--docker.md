@@ -4,12 +4,12 @@
 #  run  docker
 go into the **root directory** of this repository and run 
 ```
-docker-compose up -d --build
+docker-compose --env-file=docker.env up -d --build
 ```
 
 If you want to run a specific service
 ```
-docker-compose up -d <service_name> --build
+docker-compose --env-file=docker.env up -d <service_name> --build
 ```
 
 # issues
