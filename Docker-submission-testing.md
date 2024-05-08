@@ -19,14 +19,14 @@ This method focuses on direct console log outputs and conditional push permissio
 
 **Variables and Setup**
 - **Image**: fedora (Docker container image)
-- **Input**: /input/helloworld.sh containing the script submissioned by the student:
+- **Input**: /shared/input/helloworld.sh containing the script submissioned by the student:
   ```bash
   echo 'Hello World'
   ```
 - **Script**: 
   ```java
   String script = "output=$(bash /input/helloworld.sh); if [[ \"$output\" == 'Hello World' ]]; then echo 'Test one is successful'; 
-  echo 'PUSH ALLOWED' > /output/testOutput; else echo 'PUSH DENIED'; > /output/testOutput; fi"
+  echo 'PUSH ALLOWED' > /shared/output/testOutput; else echo 'PUSH DENIED'; > /shared/output/testOutput; fi"
   ```
 
 **Executing the container**
@@ -71,7 +71,7 @@ This method uses a templated approach to manage and evaluate outputs, making it 
 
 - **Script**: 
   ```java
-  String script = "python3 /input/helloworld.py > output/ConsoleLogHelloWorld
+  String script = "python3 /shared/input/helloworld.py > /shared/doutput/ConsoleLogHelloWorld
   ```
 **Executing the container**
 1. **Create and Start a Container**
