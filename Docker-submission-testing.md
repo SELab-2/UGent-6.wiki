@@ -25,7 +25,7 @@ This method focuses on direct console log outputs and conditional push permissio
   ```
 - **Script**: 
   ```java
-  String script = "output=$(bash /input/helloworld.sh); if [[ \"$output\" == 'Hello World' ]]; then echo 'Test one is successful'; 
+  String script = "output=$(bash /shared/input/helloworld.sh); if [[ \"$output\" == 'Hello World' ]]; then echo 'Test one is successful'; 
   echo 'PUSH ALLOWED' > /shared/output/testOutput; else echo 'PUSH DENIED'; > /shared/output/testOutput; fi"
   ```
 
@@ -56,7 +56,7 @@ This method uses a templated approach to manage and evaluate outputs, making it 
 
 **Variables and Setup**
 - **Image**: fedora (Docker container image)
-- **Input**: /input/helloworld.py containing a python script submissioned by the student:
+- **Input**: /shared/input/helloworld.py containing a python script submissioned by the student:
   ```python
   print('Hello world')
   ```
