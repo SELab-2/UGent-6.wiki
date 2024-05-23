@@ -16,7 +16,9 @@ Edit the file
 
 ## Backend
 In order to run the backend, first we have to setup a postgresql database.
-Either use a local installation or use the docker-compose file in the root directory.
+Either use a local installation or use the docker-compose file in the root directory, see the guide on running docker in this wiki.
+
+If you have correct application.properties and application-secrets.properties files in the `backend/app/src/main/resources/` folder, then you can start up the server with: ``` ./gradlew bootRun ```
 
 #### If using docker-compose
 Please make a .env file
