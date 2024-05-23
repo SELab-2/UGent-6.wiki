@@ -34,5 +34,9 @@ Standaard wordt er in de lokale uitvoering geen mongodb storage gebruikt, maar g
 Ook hier is een environment file nodig. Voorzie een file .env in de directory ```backend/web-bff/App/``` met de nodige environment variables.
 
 ## Frontend
-
-Execute ```npm run start```  in ```frontend/``` directory.
+Execute
+```
+cd frontend\n
+npm install
+npm run start
+```
