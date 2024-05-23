@@ -12,7 +12,6 @@ If ready clone the repository of github into a folder on your computer. For the 
 Our website uses environment files in a couple different parts.
 To simplify the creating process of these files, we have supplied templates and a generate script. Please fill in this template with the correct values and execute the script envBuilder.py
 
-Edit the file 
 
 ## Backend
 In order to run the backend, first we have to setup a postgresql database.
