@@ -62,7 +62,6 @@ If you encounter any issues while running the project, try the following:
 
 * If the `docker-compose` command fails, you might need admin privileges. Try running the command with `sudo`.
 
-* Ensure the file `backend/db/password.txt` exists. You have to create this file yourself.
 
 * If you have issues connecting to the database, ensure there is only one server running on port 5432. You can check this by running the following command on Linux:
 
