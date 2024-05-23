@@ -21,12 +21,6 @@ The project is composed of four main parts:
 ## Running the Project
 
 ### Database
-To start the database, navigate to the root directory of this repository and execute the following command:
-
-```bash
-docker-compose up -d --build
-```
-
 For running the production version with nginx support, use:
 
 ```bash
