@@ -47,7 +47,7 @@ Navigate to the frontend directory and execute:
 
 ```bash
 npm install
-npm build
+npm run build
 ```
 
 ### Express Server
