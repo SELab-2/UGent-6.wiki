@@ -31,8 +31,15 @@ docker-compose -f docker-compose.prod.yaml up -d --build
 Navigate to `backend/app/` and execute the following commands:
 
 ```bash
-gradle build
-gradle run
+cd /home/selab2/pigeon/backend/app
+./gradlew clean build --no-daemon
+rm -rf gradle.log
+nohup java -jar build/libs/pidgeon-0.0.1-SNAPSHOT.jar &> gradle.log &
+```
+
+To view the logs run
+```bash
+tail -f gradle.log
 ```
 
 ### Frontend
@@ -48,7 +55,16 @@ Navigate to `backend/web-bff/app` and execute:
 
 ```bash
 npm install
-npm start
+pm2 start ./bin/www.js --name "express-server"
+```
+
+To view the logs run
+```bash
+pm2 logs express-server --lines 30
+```
+To stop it run
+```
+pm2 stop express-server
 ```
 
 ## Troubleshooting
