@@ -25,7 +25,7 @@ application.properties en application-secrets.properties.
 
 ## Express server
 
-For this server a file called **.env** is required in the directory `backend/web-bff/App/`. See the provided template in .env.dev for details
+For this server a file called **.env** is required in the directory `backend/web-bff/App/`. See the provided template in .env.dev for details.
 
 Execute
 ```
