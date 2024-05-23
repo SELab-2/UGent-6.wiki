@@ -6,7 +6,7 @@ The prerequisites:
 - recent versions of node and npm (use a node version manager like [nvm](https://github.com/nvm-sh/nvm) if you're having trouble with this step). 
 - postgresql installation or docker and docker-compose
 
-If ready clone the repository of github into a folder on your computer. For the sake of this guide i will refer to this folder as the root folder with name UGent-6. This is the default name.
+If ready clone the repository of github into a folder on your computer.
 
 ## Environments
 Our website uses environment files in a couple different parts.
