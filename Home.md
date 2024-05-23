@@ -1,1 +1,3 @@
-Welcome to the UGent-6 wiki!
+# Welcome to the PigeonHole wiki!
+For more information of how to deploy see [local devolopment](https://github.com/SELab-2/UGent-6/wiki/User-guide-for-local-development) or [production](https://github.com/SELab-2/UGent-6/wiki/User-guide-for-production-setup)
+for information on how to change the docker testing setup see [this article](https://github.com/SELab-2/UGent-6/wiki/Docker-submission-testing)
