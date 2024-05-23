@@ -17,7 +17,11 @@ To simplify the creating process of these files, we have supplied templates and 
 In order to run the backend, first we have to setup a postgresql database.
 Either use a local installation or use the docker-compose file in the root directory, see the guide on running docker in this wiki.
 
-If you have correct application.properties and application-secrets.properties files in the `backend/app/src/main/resources/` folder, then you can start up the server with: ``` ./gradlew bootRun ```
+If you have correct application.properties and application-secrets.properties files in the `backend/app/src/main/resources/` folder, then you can start up the server with: 
+```
+cd backend/app/
+./gradlew bootRun
+```
 
 
 ## Express server
@@ -26,7 +30,7 @@ For this server a file called **.env** is required in the directory `backend/web
 
 Execute
 ```
-cd backend/web-bff/App
+cd backend/web-bff/App/
 npm install
 npm run dev
 ```
@@ -35,7 +39,7 @@ npm run dev
 ## Frontend
 Execute
 ```
-cd frontend
+cd frontend/
 npm install
 npm run start
 ```
