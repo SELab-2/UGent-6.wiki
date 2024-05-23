@@ -20,10 +20,6 @@ Either use a local installation or use the docker-compose file in the root direc
 
 If you have correct application.properties and application-secrets.properties files in the `backend/app/src/main/resources/` folder, then you can start up the server with: ``` ./gradlew bootRun ```
 
-#### If using docker-compose
-Please make a .env file
-
-application.properties en application-secrets.properties.
 
 ## Express server
 
