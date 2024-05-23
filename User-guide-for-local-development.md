@@ -24,14 +24,16 @@ Please make a .env file
 application.properties en application-secrets.properties.
 
 ## Express server
-In de directory ```backend/web-bff/App/``` voer je eerst  ```npm install``` uit en dan ```npm run start``` om standaard te runnen of ```npm run dev``` om te auto reloaden bij aanpassingen.
-
-Als je de mongodb storage wil testen, dan moet je zien dat er een mongodb community edition process op je computer aan het runnen is.
-Ikzelf heb in de mongosh shell de database en user zelf aangemaakt voor te verbinden met de server.
-
-Standaard wordt er in de lokale uitvoering geen mongodb storage gebruikt, maar gewoon in memory storage.
 
 Ook hier is een environment file nodig. Voorzie een file .env in de directory ```backend/web-bff/App/``` met de nodige environment variables.
+
+Execute
+```
+cd backend/web-bff/App
+npm install
+npm run dev
+```
+
 
 ## Frontend
 Execute
