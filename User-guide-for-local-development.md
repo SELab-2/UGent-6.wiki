@@ -36,7 +36,7 @@ Ook hier is een environment file nodig. Voorzie een file .env in de directory ``
 ## Frontend
 Execute
 ```
-cd frontend\n
+cd frontend
 npm install
 npm run start
 ```
