@@ -20,7 +20,7 @@ Here you can choose to either use a local installation of PostgreSQL or use the 
 To use Docker, make sure Docker is running on your device, and run following commands in a terminal in the root directory of this repository:
 
 ```
-docker-compose --env-file=docker.env up -d --build
+docker-compose -f docker-compose.yml --env-file=.env up db -d --build
 ```
 
 ### Using a local PostgreSQL installation
